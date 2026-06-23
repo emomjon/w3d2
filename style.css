@@ -2,3 +2,26 @@
 {
     margin: 0;
 }
+.glavni{
+    display: flex;
+    background-color: grey;
+    margin-top: 300px;
+}
+.box1{
+    width: 400px;
+    height: 400px;
+    background-color: red;
+    position: relative;
+    left: 100px;
+    top: 100px;
+}
+.box2{
+    width: 400px;
+    height: 400px;
+    background-color: blue;
+}
+.box3{
+    width: 400px;
+    height: 400px;
+    background-color: green;
+}
